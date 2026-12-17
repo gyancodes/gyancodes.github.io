@@ -1,157 +1,72 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gyan Prakash Tiwari — building products and learning software engineering from first principles.">
   <title>Gyan Prakash Tiwari</title>
-  <meta name="description" content="Gyan Prakash Tiwari. I've spent the last few years building products across financial technology and social platforms.">
+
   <style>
-    :root {
-      color-scheme: light;
-      --paper: #f8f5ec;
-      --ink: #292820;
-      --muted: #625f53;
-      --rust: #94371f;
-      --line: #bdb9a9;
-      --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
-    }
-    * { box-sizing: border-box; }
     body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--paper);
-      font: 1.08rem/1.55 Georgia, serif;
+      max-width: 640px;
+      margin: 64px auto;
+      padding: 0 24px;
+      font-family: system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      color: #222;
+      background: #fff;
     }
-    main, footer { width: min(58rem, calc(100% - 3rem)); margin-inline: auto; }
-    main { margin-top: clamp(1.5rem, 5vw, 4rem); border-top: 4px double var(--ink); }
-    header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 2rem 0; }
-    h1, h2, h3, .work-meta, .project-status, header a, footer { font-family: var(--mono); }
-    h1 { font-size: clamp(2rem, 5.8vw, 4.2rem); line-height: 1.1; letter-spacing: -.075em; margin: 0 0 .6rem; }
-    a { color: var(--rust); text-underline-offset: .2em; }
-    a:hover { text-decoration-thickness: 2px; }
-    a:focus-visible { outline: 2px solid var(--rust); outline-offset: 4px; }
-    header a { font-size: .93rem; }
-    .terminal { color: var(--rust); margin: 0 1rem 0 0; font: 700 clamp(.63rem, 1.3vw, .86rem)/1.05 var(--mono); }
-    section { border-top: 1px solid var(--line); padding: 1.3rem 0 1.6rem; min-width: 0; }
-    h2 { display: flex; align-items: center; gap: .65rem; margin: 0 0 .9rem; color: var(--rust); font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; }
-    h2::before { content: ""; width: .55rem; height: .55rem; background: currentColor; }
-    h3 { margin: 0; font-size: 1.12rem; letter-spacing: -.04em; }
-    p { margin: 0; }
-    .reading-row { display: grid; grid-template-columns: 10rem minmax(0, 62ch); align-items: baseline; padding-block: 2rem; }
-    .columns { display: grid; grid-template-columns: 1.2fr 1fr; gap: 0 3rem; }
-    ul { margin: 0; padding: 0; list-style: none; }
-    .projects li + li { border-top: 1px dashed var(--line); margin-top: 1rem; padding-top: 1rem; }
-    .work-meta { color: var(--muted); font-size: .79rem; margin: .2rem 0 .35rem; }
-    .project-head { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: .35rem; }
-    .project-status { border: 1px solid #929780; color: #455239; font-size: .68rem; padding: 0 .35rem; }
-    .learning { list-style-position: inside; }
-    .learning li { list-style: square inside; }
-    .learning li::marker { color: var(--rust); font-size: .75em; }
-    .contact ul { display: flex; flex-wrap: wrap; gap: .45rem 1.5rem; }
-    footer { border-top: 4px double var(--ink); padding: .9rem 0 2rem; color: var(--muted); font-size: .9rem; }
-    @media (max-width: 640px) {
-      main, footer { width: calc(100% - 2.25rem); }
-      .reading-row, .columns { display: block; }
-      .terminal { font-size: .52rem; margin: 0; }
-      header { padding: 1.4rem 0; }
-      .contact ul { display: grid; }
+
+    h1 {
+      font-size: 28px;
+      line-height: 1.3;
     }
-    @media (max-width: 380px) { .terminal { display: none; } }
+
+    a {
+      color: inherit;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      margin-top: 24px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        color: #e5e5e5;
+        background: #171717;
+      }
+    }
   </style>
 </head>
 <body>
+  <main>
+    <h1>Hi, Gyan here.</h1>
 
-<main>
-<header>
-<div>
-<h1>Hi, Gyan Here</h1>
-<!-- <p><i>24' CS Grad &middot; Software Engineer</i></p> -->
-<p><a href="https://github.com/gyancodes">github.com/gyancodes</a></p>
+    <p>
+      I build products and approach engineering from first principles.
+      Previously, I worked with a small team to build and launch
+      <a href="https://dhansamuh.vercel.app">Dhansamuh</a>,
+      a digital platform for managing informal savings groups, and
+      <a href="https://github.com/gyancodes/talkbuddys">TalkBuddys</a>,
+      a marketplace for human companionship.
+      Currently, I'm building
+      <a href="https://github.com/gyancodes/dispatch">Dispatch</a>,
+      a newsletter service, and Pulse, an infrastructure monitoring
+      tool, while deepening my understanding of software engineering
+      and systems. I'm seeking a junior backend or full-stack
+      engineering role where I can take end-to-end ownership,
+      solve real problems, and contribute to building products
+      from zero to one.
+    </p>
 
-</div>
-<pre class="terminal" aria-hidden="true">
-    .---------------------.
-    | .-----------------. |
-    | | &gt;_              | |
-    | |                 | |
-    | |                 | |
-    | '-----------------' |
-    |__________________o__|
-          _|_______|_
-       .-'-----------'-.
-      /_/_/_/_/_/_/_/_/|
-      '---------------'
-</pre>
-</header>
-<section class="reading-row">
-
-<h2>About</h2>
-<p>
-I am 24' CS Grad, spent last few years building and launching products independently with small bootstrapped team, none of them worked - I learned a lot building from scratch, now starting from zero, investing in fundamentals and figuring out what next. <br> <br>Currently seeking junior
-backend/full-stack role where I can take ownership from end to end and contribute to product from zero to one.
-</p>
-
-</section>
-<section class="reading-row">
-  <h2>Work</h2>
-  <div>
-    <h3>Product and Engineering</h3>
-    <p class="work-meta"><time datetime="2023">2023</time>&ndash;<time datetime="2026">2026</time></p>
-    <p>With a small, bootstrapped team, I built and launched <strong>Dhansamuh (digital committee)</strong> to help people manage informal savings groups and <strong>TalkBuddys</strong> to help people find real companion in the age of AI.</p>
-  </div>
-</section>
-<section class="reading-row">
-<h2>Projects</h2>
-<ul class="projects">
-  <li>
-    <div class="project-head">
-      <h3><a href="https://github.com/gyancodes/dispatch">Dispatch</a></h3>
-      <span class="project-status">Building</span>
-    </div>
-    <p>A minimal, cloud-based newsletter service.</p>
-  </li>
-  <li>
-    <div class="project-head">
-      <h3>Pulse</h3>
-      <span class="project-status">Building</span>
-    </div>
-    <p>Lightweight monitoring and observability for your infrastructure and services.</p>
-  </li>
-</ul>
-
-</section>
-<div class="columns">
-<section>
-<h2>Skills</h2>
-
-<p>TypeScript, JavaScript, Go, SQL</p>
-<p> React, Next.js, Node.js, Express</p>
-<p>Docker, Kubernetes, PostgreSQL, Git, Linux, CI/CD</p>
-
-</section>
-<section class="learning">
-<h2>Currently Exploring</h2>
-<ul>
-  <li>Infrastructure &amp; DevOps</li>
-  <li>AI / Machine Learning</li>
-</ul>
-
-</section>
-</div>
-<section class="contact">
-<h2>Contact</h2>
-<ul>
-  <li>GitHub: <a href="https://github.com/gyancodes">github.com/gyancodes</a></li>
-  <li>Email: <a href="mailto:gyancodes01@gmail.com">gyancodes01@gmail.com</a></li>
-  <li>LinkedIn: <a href="https://www.linkedin.com/in/gyancodes/">linkedin.com/in/gyancodes</a></li>
-</ul>
-
-</section>
-</main>
-<footer>
-
-<p><small>Built with plain HTML.</small></p>
-
-</footer>
+    <footer>
+      <a href="https://github.com/gyancodes">GitHub</a>
+      &middot;
+      <a href="https://www.linkedin.com/in/gyancodes/">LinkedIn</a>
+    </footer>
+  </main>
 </body>
 </html>
